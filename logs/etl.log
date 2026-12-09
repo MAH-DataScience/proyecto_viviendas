@@ -1,0 +1,32 @@
+2026-12-07 10:00:54,848 [INFO] etl.main: === Inicio del ETL ===
+2026-12-07 10:00:54,850 [INFO] etl.extract: CSV leído: 281 filas, 11 columnas
+2026-12-07 10:00:54,851 [INFO] etl.extract: Tipos de datos: {'id_vivienda': 'int64', 'zona': 'str', 'tipo_propiedad': 'str', 'habitaciones': 'float64', 'banos': 'int64', 'metros_cuadrados': 'float64', 'antiguedad_anios': 'int64', 'parqueos': 'int64', 'estado_propiedad': 'str', 'precio_dop': 'float64', 'fecha_publicacion': 'str'}
+2026-12-07 10:00:54,863 [INFO] etl.transform: Reporte de calidad: {'filas_entrada': 281, 'duplicados_eliminados': 1, 'ids_duplicados_eliminados': [24], 'nulos_originales': {'habitaciones': 1, 'metros_cuadrados': 1, 'precio_dop': 1}, 'valores_invalidos': {}, 'fechas_invalidas': 0, 'filas_eliminadas_sin_precio': 1, 'ids_sin_precio': [18], 'valores_imputados': [{'id_vivienda': 97, 'columna': 'habitaciones', 'valor': 3.0, 'tipo': 'Penthouse'}, {'id_vivienda': 59, 'columna': 'metros_cuadrados', 'valor': 173.0, 'tipo': 'Apartamento'}], 'atipicos_precio_m2_iqr': 0, 'banos_mayor_que_habitaciones': 79, 'studios_mayores_150m2': 11, 'filas_salida': 279}
+2026-12-07 10:00:54,866 [INFO] etl.load: CSV limpio guardado en C:\Users\Especialista BPA\Desktop\Mauri\PROYECTO_FINAL_PROGRAMACION_IV\proyecto_viviendas\data\viviendas_limpio.csv (279 filas)
+2026-12-07 10:00:54,880 [INFO] etl.load: SQLite OK: 279 filas en la tabla 'viviendas_limpias'. Consulta de verificación:
+              zona  viviendas  precio_promedio
+          Piantini         30       21288669.0
+              Naco         24       16159506.0
+  Evaristo Morales         43       15554276.0
+            Gazcue         37       13712659.0
+      Arroyo Hondo         42       13698210.0
+        Los Prados         36       11347276.0
+         Alma Rosa         33        8687199.0
+Santo Domingo Este         34        7465071.0
+2026-12-07 10:00:54,880 [INFO] etl.main: === ETL terminado: 281 filas de entrada -> 279 filas limpias ===
+2026-12-07 10:08:44,333 [INFO] etl.main: === Inicio del ETL ===
+2026-12-07 10:08:44,334 [INFO] etl.extract: CSV leído: 281 filas, 11 columnas
+2026-12-07 10:08:44,334 [INFO] etl.extract: Tipos de datos: {'id_vivienda': 'int64', 'zona': 'str', 'tipo_propiedad': 'str', 'habitaciones': 'float64', 'banos': 'int64', 'metros_cuadrados': 'float64', 'antiguedad_anios': 'int64', 'parqueos': 'int64', 'estado_propiedad': 'str', 'precio_dop': 'float64', 'fecha_publicacion': 'str'}
+2026-12-07 10:08:44,343 [INFO] etl.transform: Reporte de calidad: {'filas_entrada': 281, 'duplicados_eliminados': 1, 'ids_duplicados_eliminados': [24], 'nulos_originales': {'habitaciones': 1, 'metros_cuadrados': 1, 'precio_dop': 1}, 'valores_invalidos': {}, 'fechas_invalidas': 0, 'filas_eliminadas_sin_precio': 1, 'ids_sin_precio': [18], 'valores_imputados': [{'id_vivienda': 97, 'columna': 'habitaciones', 'valor': 3.0, 'tipo': 'Penthouse'}, {'id_vivienda': 59, 'columna': 'metros_cuadrados', 'valor': 173.0, 'tipo': 'Apartamento'}], 'atipicos_precio_m2_iqr': 0, 'banos_mayor_que_habitaciones': 79, 'studios_mayores_150m2': 11, 'filas_salida': 279}
+2026-12-07 10:08:44,346 [INFO] etl.load: CSV limpio guardado en C:\Users\Especialista BPA\Desktop\Mauri\PROYECTO_FINAL_PROGRAMACION_IV\proyecto_viviendas\data\viviendas_limpio.csv (279 filas)
+2026-12-07 10:08:44,356 [INFO] etl.load: SQLite OK: 279 filas en la tabla 'viviendas_limpias'. Consulta de verificación:
+              zona  viviendas  precio_promedio
+          Piantini         30       21288669.0
+              Naco         24       16159506.0
+  Evaristo Morales         43       15554276.0
+            Gazcue         37       13712659.0
+      Arroyo Hondo         42       13698210.0
+        Los Prados         36       11347276.0
+         Alma Rosa         33        8687199.0
+Santo Domingo Este         34        7465071.0
+2026-12-07 10:08:44,357 [INFO] etl.main: === ETL terminado: 281 filas de entrada -> 279 filas limpias ===

@@ -1,0 +1,55 @@
+{
+  "modelo": "Random Forest",
+  "variables_numericas": [
+    "habitaciones",
+    "banos",
+    "metros_cuadrados",
+    "antiguedad_anios",
+    "parqueos"
+  ],
+  "variables_categoricas": [
+    "zona",
+    "tipo_propiedad",
+    "estado_propiedad"
+  ],
+  "valores_categoricos": {
+    "zona": [
+      "Alma Rosa",
+      "Arroyo Hondo",
+      "Evaristo Morales",
+      "Gazcue",
+      "Los Prados",
+      "Naco",
+      "Piantini",
+      "Santo Domingo Este"
+    ],
+    "tipo_propiedad": [
+      "Apartamento",
+      "Casa",
+      "Penthouse",
+      "Studio"
+    ],
+    "estado_propiedad": [
+      "Bueno",
+      "Excelente",
+      "Regular"
+    ]
+  },
+  "filas_entrenamiento": 223,
+  "filas_prueba": 56,
+  "semilla": 42,
+  "metricas": {
+    "Regresión Lineal": {
+      "MAE": 1807782.3303912526,
+      "RMSE": 2369017.9916736423,
+      "R2": 0.9143850126699681,
+      "R2_validacion_cruzada_5": 0.8844178857569724
+    },
+    "Random Forest": {
+      "MAE": 1596460.4895238094,
+      "RMSE": 2097784.989148737,
+      "R2": 0.9328671591359611,
+      "R2_validacion_cruzada_5": 0.8525400183991445
+    }
+  }
+}

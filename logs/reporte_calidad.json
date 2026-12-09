@@ -1,0 +1,36 @@
+{
+  "filas_entrada": 281,
+  "duplicados_eliminados": 1,
+  "ids_duplicados_eliminados": [
+    24
+  ],
+  "nulos_originales": {
+    "habitaciones": 1,
+    "metros_cuadrados": 1,
+    "precio_dop": 1
+  },
+  "valores_invalidos": {},
+  "fechas_invalidas": 0,
+  "filas_eliminadas_sin_precio": 1,
+  "ids_sin_precio": [
+    18
+  ],
+  "valores_imputados": [
+    {
+      "id_vivienda": 97,
+      "columna": "habitaciones",
+      "valor": 3.0,
+      "tipo": "Penthouse"
+    },
+    {
+      "id_vivienda": 59,
+      "columna": "metros_cuadrados",
+      "valor": 173.0,
+      "tipo": "Apartamento"
+    }
+  ],
+  "atipicos_precio_m2_iqr": 0,
+  "banos_mayor_que_habitaciones": 79,
+  "studios_mayores_150m2": 11,
+  "filas_salida": 279
+}

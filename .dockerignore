@@ -1,0 +1,7 @@
+logs/
+notebooks/
+visualizations/
+tests/
+airflow/
+__pycache__/
+*.pyc

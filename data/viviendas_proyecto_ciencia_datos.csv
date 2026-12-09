@@ -1,0 +1,282 @@
+﻿id_vivienda,zona,tipo_propiedad,habitaciones,banos,metros_cuadrados,antiguedad_anios,parqueos,estado_propiedad,precio_dop,fecha_publicacion
+1,Evaristo Morales,Apartamento,5,2,290,29,2,Bueno,26386704,2025-06-01
+2,Los Prados,Casa,2,1,280,27,3,Bueno,16520656,2026-06-03
+3,Los Prados,Apartamento,1,2,76,16,3,Excelente,4799019,2024-07-08
+4,Arroyo Hondo,Apartamento,4,2,95,12,0,Excelente,7715157,2025-04-25
+5,Gazcue,Apartamento,2,2,59,9,0,Bueno,5046327,2026-03-27
+6,Los Prados,Apartamento,4,4,38,8,3,Bueno,3640450,2026-01-23
+7,Santo Domingo Este,Casa,2,1,55,22,0,Excelente,3633518,2026-04-18
+8,Naco,Apartamento,4,5,89,31,3,Bueno,9340024,2024-02-22
+9,Arroyo Hondo,Penthouse,1,1,339,2,2,Bueno,23187335,2025-05-22
+10,Piantini,Apartamento,2,2,255,10,3,Bueno,26248428,2025-12-15
+11,Gazcue,Penthouse,5,2,252,1,2,Bueno,21914390,2026-04-12
+12,Alma Rosa,Studio,1,2,39,7,0,Bueno,1898708,2024-07-14
+13,Alma Rosa,Apartamento,2,1,220,20,1,Bueno,11009310,2025-09-22
+14,Evaristo Morales,Casa,1,2,200,27,0,Bueno,17534205,2024-05-13
+15,Evaristo Morales,Apartamento,3,3,158,21,3,Bueno,13412271,2025-10-03
+16,Evaristo Morales,Penthouse,3,1,331,20,3,Bueno,33659042,2024-01-31
+17,Alma Rosa,Studio,1,1,81,21,0,Bueno,3113982,2025-03-28
+18,Piantini,Apartamento,3,1,115,28,1,Bueno,,2026-03-10
+19,Santo Domingo Este,Apartamento,1,1,44,2,3,Bueno,2992690,2024-12-24
+20,Santo Domingo Este,Casa,2,1,278,19,0,Bueno,9536258,2025-07-01
+21,Los Prados,Studio,1,2,89,35,0,Excelente,4515713,2025-07-15
+22,Piantini,Apartamento,2,2,259,30,3,Bueno,31906032,2024-09-04
+23,Evaristo Morales,Apartamento,4,3,99,35,1,Regular,8480579,2024-01-16
+24,Gazcue,Apartamento,2,1,227,33,0,Excelente,13003240,2026-04-21
+25,Alma Rosa,Apartamento,4,2,185,19,0,Bueno,9242671,2025-12-15
+26,Evaristo Morales,Apartamento,4,5,226,17,2,Bueno,18028284,2025-11-15
+27,Piantini,Casa,3,2,93,14,2,Excelente,12838680,2024-06-16
+28,Evaristo Morales,Casa,4,3,146,6,1,Bueno,13837796,2025-12-09
+29,Arroyo Hondo,Apartamento,3,3,273,23,0,Excelente,22305042,2024-02-01
+30,Santo Domingo Este,Apartamento,2,1,61,23,0,Bueno,2339921,2026-01-01
+31,Santo Domingo Este,Apartamento,5,3,248,30,1,Bueno,8976341,2026-01-11
+32,Piantini,Apartamento,1,2,218,31,3,Bueno,25970955,2025-12-03
+33,Arroyo Hondo,Penthouse,3,4,214,11,2,Bueno,20082406,2024-12-13
+34,Naco,Apartamento,5,3,264,32,1,Bueno,25937412,2026-02-16
+35,Gazcue,Casa,1,1,96,10,2,Excelente,7403501,2024-03-18
+36,Evaristo Morales,Apartamento,2,3,107,14,1,Excelente,11026652,2024-09-18
+37,Evaristo Morales,Apartamento,1,2,152,5,2,Bueno,14773216,2025-06-13
+38,Evaristo Morales,Penthouse,2,1,164,16,3,Excelente,16077498,2024-08-08
+39,Santo Domingo Este,Casa,1,2,58,22,3,Excelente,3685939,2026-02-13
+40,Arroyo Hondo,Apartamento,5,4,135,19,3,Bueno,10267971,2025-12-10
+41,Piantini,Casa,2,1,126,18,1,Bueno,16297799,2026-01-03
+42,Santo Domingo Este,Apartamento,1,2,239,22,1,Bueno,8469619,2024-11-04
+43,Naco,Apartamento,5,2,94,34,2,Excelente,10085803,2024-10-03
+44,Evaristo Morales,Penthouse,1,2,299,0,0,Regular,27349650,2026-06-19
+45,Gazcue,Apartamento,5,1,47,0,0,Regular,3827094,2024-05-19
+46,Los Prados,Apartamento,4,5,204,23,0,Excelente,12875135,2025-09-09
+47,Arroyo Hondo,Penthouse,3,2,303,15,2,Bueno,24259390,2024-07-16
+48,Los Prados,Apartamento,3,3,190,13,0,Excelente,13447284,2026-03-04
+49,Arroyo Hondo,Apartamento,1,1,51,1,1,Regular,2771499,2024-08-09
+50,Santo Domingo Este,Studio,1,2,98,10,0,Regular,3458357,2024-10-05
+51,Gazcue,Studio,1,1,127,11,0,Bueno,6887525,2026-05-26
+52,Los Prados,Apartamento,5,2,227,32,0,Bueno,14165868,2025-10-20
+53,Piantini,Apartamento,1,2,204,27,0,Bueno,22040214,2025-02-25
+54,Los Prados,Apartamento,2,2,290,24,2,Regular,15067195,2024-07-05
+55,Piantini,Apartamento,1,1,233,25,1,Excelente,24054268,2025-10-11
+56,Gazcue,Apartamento,2,3,58,26,3,Bueno,3901581,2024-10-14
+57,Naco,Apartamento,4,3,62,3,1,Excelente,6996073,2024-06-11
+58,Gazcue,Apartamento,1,1,80,14,0,Excelente,6250943,2026-01-31
+59,Alma Rosa,Apartamento,3,1,,24,2,Bueno,12329114,2024-09-27
+60,Alma Rosa,Casa,5,4,56,3,2,Regular,5624036,2025-06-15
+61,Gazcue,Apartamento,5,1,194,8,2,Bueno,12875080,2024-06-21
+62,Gazcue,Apartamento,4,5,165,28,3,Excelente,11735074,2024-03-09
+63,Gazcue,Apartamento,1,2,289,35,2,Bueno,18445121,2025-11-18
+64,Alma Rosa,Penthouse,2,1,149,25,1,Bueno,9904917,2026-06-05
+65,Santo Domingo Este,Casa,5,4,67,26,2,Excelente,5712741,2024-01-09
+66,Arroyo Hondo,Apartamento,3,2,153,11,2,Regular,10145423,2024-02-12
+67,Evaristo Morales,Apartamento,5,2,238,26,3,Excelente,21663437,2025-12-20
+68,Piantini,Apartamento,5,3,260,13,2,Bueno,26388796,2024-05-14
+69,Santo Domingo Este,Studio,1,2,95,21,0,Bueno,3536332,2025-06-15
+70,Gazcue,Casa,4,3,220,9,3,Excelente,17928947,2025-10-08
+71,Alma Rosa,Casa,3,3,240,3,3,Bueno,15349270,2025-10-12
+72,Evaristo Morales,Studio,1,1,94,24,3,Excelente,9011847,2026-05-26
+73,Los Prados,Penthouse,2,2,207,2,0,Excelente,17310516,2024-10-12
+74,Piantini,Apartamento,3,3,43,35,1,Bueno,6133621,2025-01-12
+75,Naco,Apartamento,5,4,170,35,2,Excelente,14710637,2024-01-28
+76,Evaristo Morales,Studio,1,1,191,30,1,Bueno,12967869,2025-06-26
+77,Evaristo Morales,Apartamento,2,2,180,20,1,Excelente,16650476,2026-06-14
+78,Gazcue,Studio,1,2,139,24,2,Bueno,8470477,2025-07-26
+79,Piantini,Apartamento,4,2,153,34,0,Bueno,16755763,2025-04-18
+80,Alma Rosa,Apartamento,1,1,287,6,2,Bueno,12513525,2024-03-14
+81,Arroyo Hondo,Apartamento,1,1,265,4,3,Excelente,18782235,2025-08-08
+82,Gazcue,Casa,5,2,169,22,2,Excelente,12398207,2025-05-07
+83,Santo Domingo Este,Apartamento,5,4,54,33,3,Bueno,3095374,2025-03-10
+84,Arroyo Hondo,Studio,1,2,201,15,3,Excelente,15606144,2025-11-14
+85,Alma Rosa,Penthouse,1,1,222,9,3,Excelente,14060838,2025-05-01
+86,Gazcue,Studio,1,1,70,10,0,Regular,3753343,2025-03-30
+87,Piantini,Apartamento,3,2,264,29,0,Bueno,28628893,2024-09-08
+88,Los Prados,Apartamento,4,1,207,5,1,Bueno,13390318,2024-03-24
+89,Los Prados,Casa,1,2,77,8,1,Regular,4893567,2024-01-20
+90,Los Prados,Apartamento,2,2,271,3,1,Regular,13741794,2025-04-23
+91,Arroyo Hondo,Penthouse,2,2,310,34,2,Bueno,21286305,2024-10-18
+92,Naco,Casa,1,2,258,19,2,Bueno,27481042,2024-12-04
+93,Arroyo Hondo,Casa,2,3,250,33,0,Bueno,17604570,2024-09-09
+94,Naco,Apartamento,5,3,144,25,1,Regular,14791425,2026-06-10
+95,Santo Domingo Este,Apartamento,3,3,84,16,3,Bueno,4344509,2025-08-14
+96,Arroyo Hondo,Apartamento,3,4,215,25,2,Bueno,17905274,2026-05-22
+97,Arroyo Hondo,Penthouse,,1,313,32,1,Bueno,21309974,2025-01-06
+98,Evaristo Morales,Penthouse,3,1,169,10,3,Regular,16941637,2026-01-29
+99,Piantini,Casa,2,2,256,31,1,Regular,30831300,2024-05-26
+100,Piantini,Studio,1,1,206,35,1,Excelente,20001553,2025-11-28
+101,Gazcue,Apartamento,2,3,88,6,2,Bueno,6565604,2026-01-12
+102,Arroyo Hondo,Penthouse,5,5,226,12,1,Bueno,17820360,2025-12-12
+103,Piantini,Casa,2,3,68,3,3,Excelente,9366845,2025-05-17
+104,Arroyo Hondo,Penthouse,3,4,380,13,0,Regular,26769224,2026-05-02
+105,Alma Rosa,Apartamento,1,2,136,11,2,Excelente,7289579,2024-10-04
+106,Evaristo Morales,Casa,4,4,253,14,3,Bueno,24594313,2024-12-10
+107,Alma Rosa,Studio,1,2,92,28,1,Excelente,3795607,2026-02-03
+108,Arroyo Hondo,Apartamento,1,1,105,5,1,Excelente,8683166,2025-05-09
+109,Los Prados,Casa,3,3,136,20,0,Bueno,9230861,2024-05-13
+110,Arroyo Hondo,Studio,1,1,140,13,1,Excelente,9726829,2024-06-30
+111,Gazcue,Penthouse,3,1,323,12,2,Excelente,25538984,2025-07-04
+112,Piantini,Casa,1,2,88,25,0,Excelente,11412906,2025-03-18
+113,Alma Rosa,Penthouse,1,1,314,11,1,Excelente,17419931,2025-09-28
+114,Los Prados,Casa,2,3,230,33,0,Excelente,12461439,2025-02-25
+115,Naco,Apartamento,4,4,72,3,1,Bueno,8801779,2025-12-05
+116,Evaristo Morales,Apartamento,5,3,103,10,3,Bueno,10238381,2024-03-09
+117,Piantini,Apartamento,2,3,74,34,2,Excelente,8063099,2024-01-04
+118,Santo Domingo Este,Apartamento,3,1,273,7,2,Bueno,9594947,2025-04-16
+119,Gazcue,Casa,3,3,286,29,2,Regular,20165167,2024-10-11
+120,Naco,Casa,5,2,110,0,1,Regular,11665075,2024-05-30
+121,Santo Domingo Este,Casa,2,3,189,13,3,Bueno,8561997,2026-03-04
+122,Santo Domingo Este,Apartamento,3,3,56,21,2,Excelente,4215737,2025-06-04
+123,Arroyo Hondo,Studio,1,1,271,33,1,Bueno,19538520,2025-10-11
+124,Evaristo Morales,Apartamento,5,2,122,2,1,Bueno,13067876,2024-11-06
+125,Arroyo Hondo,Casa,1,1,82,22,1,Regular,7231447,2026-01-20
+126,Naco,Apartamento,2,1,116,17,1,Bueno,10637527,2026-01-30
+127,Evaristo Morales,Apartamento,3,4,266,14,0,Excelente,21128693,2026-05-27
+128,Santo Domingo Este,Apartamento,1,1,124,22,0,Bueno,4887818,2025-10-14
+129,Arroyo Hondo,Apartamento,1,1,122,30,3,Regular,8588565,2024-03-04
+130,Piantini,Penthouse,1,1,386,19,0,Bueno,48396754,2025-11-02
+131,Evaristo Morales,Studio,1,2,255,21,1,Regular,21758793,2025-10-24
+132,Arroyo Hondo,Apartamento,1,2,107,18,0,Bueno,6042826,2025-02-26
+133,Evaristo Morales,Penthouse,5,3,278,25,1,Excelente,29722119,2024-09-05
+134,Arroyo Hondo,Apartamento,5,5,113,18,1,Regular,9202324,2024-02-17
+135,Arroyo Hondo,Apartamento,1,1,207,25,1,Bueno,12160680,2024-11-08
+136,Alma Rosa,Studio,1,1,46,24,3,Bueno,2801056,2025-06-12
+137,Santo Domingo Este,Apartamento,5,2,184,3,2,Bueno,9213557,2025-08-25
+138,Los Prados,Apartamento,5,1,84,9,2,Bueno,5996505,2025-12-04
+139,Naco,Apartamento,1,1,176,29,1,Bueno,13409251,2024-06-08
+140,Santo Domingo Este,Apartamento,3,3,216,20,3,Bueno,9678430,2025-02-11
+141,Arroyo Hondo,Studio,1,1,96,18,3,Bueno,7621151,2024-03-19
+142,Naco,Penthouse,4,4,247,6,2,Excelente,29090530,2026-05-16
+143,Alma Rosa,Apartamento,4,1,67,25,3,Excelente,5029320,2025-08-26
+144,Santo Domingo Este,Apartamento,2,1,116,25,2,Excelente,4843536,2025-10-12
+145,Gazcue,Apartamento,3,4,204,5,2,Regular,14946474,2025-10-25
+146,Evaristo Morales,Apartamento,1,2,173,18,0,Regular,13987257,2025-01-22
+147,Alma Rosa,Apartamento,2,3,85,26,1,Regular,4541921,2024-01-06
+148,Alma Rosa,Casa,5,5,179,16,1,Bueno,10767683,2024-04-02
+149,Arroyo Hondo,Apartamento,5,5,105,11,3,Excelente,9617332,2025-04-14
+150,Santo Domingo Este,Penthouse,1,1,229,24,1,Bueno,9656532,2024-12-20
+151,Santo Domingo Este,Apartamento,3,2,242,29,3,Bueno,11360244,2026-02-14
+152,Alma Rosa,Apartamento,4,3,236,24,3,Bueno,11347338,2024-07-28
+153,Arroyo Hondo,Casa,1,2,99,22,1,Regular,7170422,2025-06-01
+154,Santo Domingo Este,Apartamento,2,1,272,17,3,Excelente,9248246,2025-08-29
+155,Gazcue,Apartamento,5,2,260,35,3,Excelente,17780948,2025-12-01
+156,Santo Domingo Este,Penthouse,4,3,340,12,3,Bueno,18673561,2024-02-26
+157,Gazcue,Penthouse,3,3,383,33,2,Excelente,25122598,2025-04-04
+158,Arroyo Hondo,Apartamento,5,2,189,19,3,Bueno,12162530,2024-05-10
+159,Alma Rosa,Apartamento,2,3,205,3,2,Excelente,13034008,2026-06-12
+160,Naco,Penthouse,1,2,174,13,0,Bueno,21055641,2025-12-02
+161,Santo Domingo Este,Apartamento,4,1,111,8,0,Regular,5276713,2024-10-02
+162,Piantini,Apartamento,2,2,173,29,3,Bueno,19960790,2024-01-22
+163,Naco,Apartamento,2,3,204,3,1,Bueno,20306596,2024-05-09
+164,Los Prados,Apartamento,1,1,248,15,2,Excelente,12399889,2025-12-02
+165,Alma Rosa,Apartamento,1,1,290,28,0,Excelente,13813961,2025-03-19
+166,Evaristo Morales,Casa,1,1,52,35,3,Regular,4432015,2026-04-30
+167,Gazcue,Penthouse,4,1,279,7,3,Bueno,23023850,2024-07-26
+168,Alma Rosa,Apartamento,2,3,150,30,0,Regular,6182092,2026-04-12
+169,Arroyo Hondo,Apartamento,3,3,95,3,2,Bueno,8902374,2024-09-30
+170,Piantini,Casa,1,1,278,25,3,Bueno,29512095,2024-03-11
+171,Evaristo Morales,Casa,1,1,149,22,0,Bueno,11602498,2025-03-18
+172,Naco,Apartamento,1,2,126,12,2,Excelente,10891894,2024-01-30
+173,Evaristo Morales,Apartamento,4,2,120,13,1,Excelente,10892037,2024-04-04
+174,Arroyo Hondo,Apartamento,1,2,209,34,3,Regular,12499857,2024-09-09
+175,Evaristo Morales,Casa,2,3,43,19,2,Excelente,5515746,2025-05-17
+176,Piantini,Casa,1,2,260,1,3,Bueno,30920006,2024-02-19
+177,Piantini,Studio,1,2,156,10,3,Bueno,17304742,2024-06-17
+178,Alma Rosa,Casa,1,1,70,15,3,Bueno,4837030,2024-10-12
+179,Arroyo Hondo,Apartamento,5,1,61,3,1,Bueno,5627539,2025-09-04
+180,Alma Rosa,Apartamento,4,3,282,35,2,Bueno,14884719,2026-01-01
+181,Naco,Penthouse,5,1,324,16,3,Bueno,32278401,2025-05-24
+182,Gazcue,Apartamento,3,1,283,24,2,Bueno,20300373,2025-04-30
+183,Los Prados,Apartamento,4,5,277,4,2,Bueno,15568342,2025-05-08
+184,Los Prados,Apartamento,5,5,240,29,0,Bueno,13206291,2025-06-15
+185,Alma Rosa,Apartamento,2,2,75,29,0,Regular,3259139,2026-04-27
+186,Naco,Apartamento,2,1,75,14,3,Excelente,8600562,2026-03-16
+187,Alma Rosa,Apartamento,3,1,100,17,0,Bueno,5811905,2024-07-23
+188,Santo Domingo Este,Penthouse,4,1,352,22,2,Excelente,16606297,2025-09-22
+189,Naco,Studio,1,1,243,13,1,Excelente,25830071,2024-11-27
+190,Evaristo Morales,Casa,3,4,85,25,2,Bueno,8110058,2026-01-04
+191,Piantini,Casa,4,5,190,27,3,Excelente,24005566,2025-10-29
+192,Piantini,Apartamento,4,1,79,5,2,Regular,10275954,2024-02-09
+193,Alma Rosa,Casa,1,2,64,23,0,Excelente,4700285,2025-01-13
+194,Los Prados,Apartamento,1,2,217,35,3,Bueno,14048291,2025-03-18
+195,Santo Domingo Este,Casa,3,1,65,4,1,Bueno,4453973,2025-02-04
+196,Alma Rosa,Apartamento,2,2,144,29,1,Regular,7004395,2024-01-05
+197,Evaristo Morales,Studio,1,1,162,1,2,Bueno,15794911,2025-10-16
+198,Alma Rosa,Apartamento,2,1,147,31,3,Bueno,6948295,2026-03-19
+199,Los Prados,Apartamento,5,3,142,26,1,Excelente,9792314,2026-01-05
+200,Piantini,Casa,3,4,196,20,1,Excelente,24194490,2025-04-01
+201,Los Prados,Casa,1,1,253,23,0,Regular,14387672,2024-07-08
+202,Evaristo Morales,Apartamento,2,3,187,17,3,Bueno,15779179,2024-06-25
+203,Evaristo Morales,Apartamento,5,1,188,33,1,Bueno,16984712,2025-02-03
+204,Alma Rosa,Studio,1,2,136,9,1,Excelente,6566842,2025-07-13
+205,Arroyo Hondo,Penthouse,5,5,337,0,3,Bueno,27422681,2024-01-17
+206,Piantini,Apartamento,5,4,141,20,1,Bueno,16200696,2025-06-22
+207,Alma Rosa,Apartamento,4,2,161,22,2,Bueno,9056367,2025-07-14
+208,Gazcue,Apartamento,1,1,79,28,3,Excelente,5676677,2024-07-09
+209,Los Prados,Apartamento,2,3,48,4,3,Bueno,4633837,2026-06-10
+210,Gazcue,Apartamento,3,4,238,20,2,Bueno,14265230,2025-04-14
+211,Evaristo Morales,Casa,3,1,51,9,2,Bueno,6350429,2025-01-30
+212,Arroyo Hondo,Studio,1,2,232,28,1,Bueno,14074892,2024-06-02
+213,Evaristo Morales,Apartamento,5,2,249,9,3,Bueno,23114951,2024-01-13
+214,Evaristo Morales,Apartamento,3,2,151,1,0,Bueno,13019752,2025-06-30
+215,Gazcue,Studio,1,1,288,6,2,Bueno,15263486,2024-12-26
+216,Santo Domingo Este,Casa,1,2,224,33,1,Bueno,9242076,2025-04-13
+217,Los Prados,Apartamento,5,3,194,34,1,Excelente,10575935,2025-03-09
+218,Gazcue,Studio,1,1,112,35,0,Bueno,7455979,2024-03-13
+219,Evaristo Morales,Apartamento,5,1,268,27,2,Excelente,26563949,2025-04-26
+220,Gazcue,Casa,1,1,245,18,0,Regular,14665392,2026-01-24
+221,Evaristo Morales,Apartamento,3,4,246,1,0,Bueno,24003632,2025-03-10
+222,Gazcue,Apartamento,5,3,208,28,2,Bueno,14136639,2026-06-14
+223,Arroyo Hondo,Apartamento,1,1,114,0,2,Bueno,8748353,2026-02-21
+224,Los Prados,Apartamento,4,4,182,6,0,Excelente,13126066,2024-09-23
+225,Alma Rosa,Apartamento,4,1,217,29,3,Excelente,12549943,2026-05-17
+226,Evaristo Morales,Apartamento,1,1,72,9,2,Excelente,7148595,2026-04-27
+227,Arroyo Hondo,Studio,1,1,188,19,3,Excelente,15144793,2026-01-06
+228,Los Prados,Apartamento,2,1,162,3,2,Bueno,9250062,2025-08-23
+229,Gazcue,Apartamento,4,1,112,2,0,Bueno,8224844,2026-06-05
+230,Los Prados,Apartamento,3,4,256,20,1,Excelente,17147434,2026-01-25
+231,Los Prados,Apartamento,5,1,113,1,3,Bueno,7909632,2024-05-13
+232,Los Prados,Apartamento,4,1,267,2,1,Excelente,16838315,2024-01-23
+233,Los Prados,Apartamento,1,1,288,20,2,Bueno,15509330,2024-09-25
+234,Santo Domingo Este,Casa,5,3,286,2,2,Excelente,11676874,2025-05-28
+235,Gazcue,Apartamento,4,2,202,6,1,Regular,12235525,2024-07-14
+236,Piantini,Casa,2,3,80,12,3,Bueno,11489753,2026-04-22
+237,Arroyo Hondo,Casa,3,1,98,18,0,Bueno,7321898,2024-05-16
+238,Gazcue,Apartamento,4,5,278,32,3,Bueno,20145953,2024-01-13
+239,Los Prados,Apartamento,3,1,39,22,3,Bueno,2894240,2024-10-01
+240,Santo Domingo Este,Apartamento,1,2,144,1,1,Bueno,6074405,2024-10-10
+241,Santo Domingo Este,Penthouse,3,3,329,18,3,Regular,14546592,2026-01-16
+242,Los Prados,Casa,2,2,129,0,2,Excelente,9086895,2024-12-21
+243,Los Prados,Apartamento,1,2,251,15,2,Regular,16212664,2024-02-21
+244,Evaristo Morales,Apartamento,1,1,60,1,3,Excelente,5725513,2026-03-17
+245,Piantini,Apartamento,4,5,187,21,1,Excelente,20274108,2025-06-11
+246,Gazcue,Apartamento,2,1,265,13,3,Bueno,17558579,2024-02-24
+247,Gazcue,Casa,2,1,207,30,1,Regular,14848190,2024-09-04
+248,Evaristo Morales,Studio,1,1,113,6,1,Bueno,10346474,2026-05-18
+249,Arroyo Hondo,Studio,1,1,58,16,3,Bueno,3567140,2024-04-13
+250,Santo Domingo Este,Apartamento,1,2,129,0,2,Bueno,5866872,2026-05-08
+251,Naco,Casa,5,3,40,20,1,Regular,4861884,2024-10-07
+252,Alma Rosa,Casa,4,1,204,16,2,Regular,10389153,2025-03-13
+253,Naco,Penthouse,1,2,375,3,0,Bueno,35222245,2025-10-26
+254,Alma Rosa,Apartamento,1,2,217,13,1,Regular,9600616,2024-11-03
+255,Piantini,Penthouse,5,4,217,2,2,Bueno,29105148,2025-12-26
+256,Los Prados,Apartamento,4,2,108,17,0,Bueno,7621251,2025-09-09
+257,Arroyo Hondo,Casa,1,2,143,33,0,Bueno,10589150,2025-10-14
+258,Naco,Studio,1,1,56,7,3,Excelente,6210799,2025-10-11
+259,Los Prados,Apartamento,4,3,56,17,3,Excelente,4475534,2025-05-14
+260,Evaristo Morales,Casa,2,1,114,19,2,Bueno,11134429,2025-03-16
+261,Gazcue,Penthouse,4,1,357,0,2,Bueno,24013319,2024-05-29
+262,Santo Domingo Este,Casa,5,1,138,25,1,Excelente,7816555,2024-12-26
+263,Evaristo Morales,Casa,3,1,186,12,1,Excelente,17055801,2026-03-18
+264,Los Prados,Penthouse,4,1,266,13,2,Excelente,19995629,2024-07-21
+265,Arroyo Hondo,Penthouse,2,3,344,20,2,Regular,30045164,2024-11-10
+266,Piantini,Apartamento,5,5,98,4,2,Bueno,12519623,2025-09-24
+267,Piantini,Casa,4,2,229,12,2,Bueno,27561201,2025-03-14
+268,Santo Domingo Este,Studio,1,2,58,10,2,Bueno,2669443,2024-12-01
+269,Gazcue,Penthouse,5,5,175,9,2,Bueno,14579854,2024-02-18
+270,Arroyo Hondo,Apartamento,3,4,187,27,3,Bueno,13411201,2026-05-14
+271,Arroyo Hondo,Apartamento,2,2,53,3,3,Regular,4268122,2025-12-14
+272,Naco,Apartamento,5,5,184,9,3,Bueno,18599411,2025-01-09
+273,Naco,Casa,5,1,151,3,3,Bueno,15558132,2025-08-07
+274,Gazcue,Casa,5,2,223,33,2,Bueno,17013873,2025-08-27
+275,Naco,Apartamento,2,3,55,2,0,Bueno,5465933,2024-07-13
+276,Arroyo Hondo,Apartamento,1,1,281,20,0,Bueno,18137545,2025-06-29
+277,Santo Domingo Este,Apartamento,2,2,272,32,1,Bueno,9866415,2024-04-17
+278,Los Prados,Apartamento,3,4,185,22,0,Bueno,11766007,2024-10-14
+279,Evaristo Morales,Apartamento,2,1,53,32,0,Bueno,3599742,2026-05-17
+280,Evaristo Morales,Apartamento,4,1,189,11,1,Excelente,19360865,2026-02-02
+24,Gazcue,Apartamento,2,1,227,33,0,Excelente,13003240,2026-04-21
